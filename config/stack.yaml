@@ -1,0 +1,89 @@
+# v01d stack configuration
+# Each stage can be toggled. Run order follows filename prefix (00-, 10-, 20-, ...).
+
+stages:
+
+  system:
+    enabled: true
+    packages:
+      - git
+      - curl
+      - wget
+      - jq
+      - build-essential
+      - ca-certificates
+      - software-properties-common
+
+  python:
+    enabled: true
+    install_uv: true
+    install_pipx: true
+
+  ollama:
+    enabled: true
+    models:
+      - qwen2.5:7b
+      - nomic-embed-text
+      - gemma:2b
+
+  obsidian:
+    enabled: true
+    vault_path: ~/vault
+    vault_folders:
+      - 00-Inbox
+      - 10-Daily
+      - 20-Projects
+      - 30-Reference
+      - 40-Dream-Cycle
+      - 50-Archive
+
+  vault_git:
+    enabled: true
+    remote: ""
+
+  mcp_servers:
+    enabled: true
+    servers:
+      - name: mempalace
+        repo: https://github.com/SimonsonM/mempalace
+        dest: ~/mcp/mempalace
+      - name: gimp-mcp
+        repo: https://github.com/SimonsonM/gimp-mcp
+        dest: ~/mcp/gimp-mcp
+
+  dream_cycle:
+    enabled: true
+    repo: https://github.com/SimonsonM/Agent_dream_cycle
+    dest: ~/Agent_dream_cycle
+    cron_schedule: "0 3 * * *"
+    cron_enabled: false
+
+  lumen:
+    enabled: true
+    repo: https://github.com/SimonsonM/lumen
+    dest: ~/lumen
+    chroma_path: ~/lumen/chroma_data
+
+  music_stack:
+    enabled: false
+    install_supercollider: true
+    install_ace_step: false
+    install_audiocraft: false
+    install_music21_mcp: true
+
+  portfolio_repos:
+    enabled: true
+    base_dir: ~/projects
+    repos:
+      - name: music21-mcp
+        repo: https://github.com/SimonsonM/music21-mcp
+      - name: data-quality-validator
+        repo: https://github.com/SimonsonM/data-quality-validator
+      - name: AgentFlow
+        repo: https://github.com/SimonsonM/AgentFlow
+      - name: responsible-ai-dashboard
+        repo: https://github.com/SimonsonM/responsible-ai-dashboard
+
+global:
+  env_file: ~/.v01d/env
+  yes: false
