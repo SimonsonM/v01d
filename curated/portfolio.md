@@ -27,6 +27,15 @@ of the work (data-quality-validator, AgentFlow, responsible-ai-dashboard).
 - **Why:** MCP server exposing music21's theory and composition tools.
   Seven tools — key detection, harmonization, counterpoint, etc.
 
+### synapse
+- **Repo:** https://github.com/SimonsonM/synapse
+- **Status:** installed
+- **Why:** GraphRAG MCP server over the vault. Read-layer that connects
+  Lumen and Dream Cycle writes by relationship, not just keyword. The
+  third leg of the memory architecture: Lumen writes session memory,
+  Dream Cycle writes nightly research, synapse makes both queryable as
+  one graph.
+
 ---
 
 ## Installed (portfolio, not in the daily loop)
