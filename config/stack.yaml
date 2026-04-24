@@ -51,6 +51,14 @@ stages:
         repo: https://github.com/SimonsonM/gimp-mcp
         dest: ~/mcp/gimp-mcp
 
+  synapse:
+    enabled: true
+    repo: https://github.com/SimonsonM/synapse
+    dest: ~/synapse
+    # Run `synapse index` after install to build the initial graph + embeddings.
+    # Requires ollama to be running with nomic-embed-text pulled (stage 20).
+    index_on_install: true
+
   dream_cycle:
     enabled: true
     repo: https://github.com/SimonsonM/Agent_dream_cycle

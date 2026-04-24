@@ -57,6 +57,15 @@ otherwise noted.
 - **Why:** Filesystem + process control — essential for Claude Desktop to
   operate on V01d directly rather than via copy-paste.
 
+### synapse
+- **Repo:** https://github.com/SimonsonM/synapse
+- **Status:** installed
+- **Why:** GraphRAG read-layer over the Obsidian vault. Hybrid vector +
+  graph retrieval using wikilinks and frontmatter as structure. Closes
+  the read loop on Lumen and Dream Cycle writes — the vault stops being
+  write-only. Local Ollama embeddings (nomic-embed-text), ChromaDB store,
+  NetworkX graph, no LLM cost at index time.
+
 ---
 
 ## Curated (not yet installed)

@@ -40,6 +40,8 @@ check "vault is git repo"   "[ -d \"$HOME/vault/.git\" ]"
 echo "== repos =="
 check "lumen cloned"        "[ -d \"$HOME/lumen/.git\" ]"
 check "dream cycle cloned"  "[ -d \"$HOME/Agent_dream_cycle/.git\" ]"
+check "synapse cloned"      "[ -d \"$HOME/synapse/.git\" ]"
+check "synapse cli"         "[ -x \"$HOME/synapse/.venv/bin/synapse\" ]"
 
 echo
 echo "Done."
